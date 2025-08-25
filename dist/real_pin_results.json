@@ -1,0 +1,128 @@
+[
+  {
+    "id": "ITEM_1",
+    "address": "A-R-005-01",
+    "real_pin": null,
+    "status": "no_result",
+    "message": "검색결과가 0개입니다."
+  },
+  {
+    "id": "마도면",
+    "address": "고모리",
+    "real_pin": null,
+    "status": "multiple",
+    "message": "검색결과가 10개입니다. 직접 검색 필요"
+  },
+  {
+    "id": "ITEM_3",
+    "address": "382-20",
+    "real_pin": null,
+    "status": "multiple",
+    "message": "검색결과가 10개입니다. 직접 검색 필요"
+  },
+  {
+    "id": "ITEM_4",
+    "address": "A-R-011-01",
+    "real_pin": null,
+    "status": "no_result",
+    "message": "검색결과가 0개입니다."
+  },
+  {
+    "id": "소수면",
+    "address": "아성리",
+    "real_pin": null,
+    "status": "multiple",
+    "message": "검색결과가 10개입니다. 직접 검색 필요"
+  },
+  {
+    "id": "ITEM_6",
+    "address": "604",
+    "real_pin": null,
+    "status": "error",
+    "message": "오류 발생: object of type 'NoneType' has no len()"
+  },
+  {
+    "id": "ITEM_7",
+    "address": "A-R-012-05",
+    "real_pin": null,
+    "status": "no_result",
+    "message": "검색결과가 0개입니다."
+  },
+  {
+    "id": "ITEM_8",
+    "address": "동교동",
+    "real_pin": null,
+    "status": "multiple",
+    "message": "검색결과가 10개입니다. 직접 검색 필요"
+  },
+  {
+    "id": "ITEM_9",
+    "address": "374",
+    "real_pin": null,
+    "status": "error",
+    "message": "오류 발생: object of type 'NoneType' has no len()"
+  },
+  {
+    "id": "ITEM_10",
+    "address": "A-R-071-01",
+    "real_pin": null,
+    "status": "no_result",
+    "message": "검색결과가 0개입니다."
+  },
+  {
+    "id": "ITEM_11",
+    "address": "재송동",
+    "real_pin": null,
+    "status": "multiple",
+    "message": "검색결과가 10개입니다. 직접 검색 필요"
+  },
+  {
+    "id": "1200",
+    "address": "더샾센텀파크1차아파트 제113동 제6층 제603호",
+    "real_pin": "18112005010906",
+    "status": "success",
+    "message": null
+  },
+  {
+    "id": "ITEM_13",
+    "address": "A-R-121-01",
+    "real_pin": null,
+    "status": "no_result",
+    "message": "검색결과가 0개입니다."
+  },
+  {
+    "id": "부강면",
+    "address": "문곡리",
+    "real_pin": null,
+    "status": "multiple",
+    "message": "검색결과가 10개입니다. 직접 검색 필요"
+  },
+  {
+    "id": "ITEM_15",
+    "address": "777",
+    "real_pin": null,
+    "status": "error",
+    "message": "오류 발생: object of type 'NoneType' has no len()"
+  },
+  {
+    "id": "ITEM_16",
+    "address": "A-R-233-01",
+    "real_pin": null,
+    "status": "no_result",
+    "message": "검색결과가 0개입니다."
+  },
+  {
+    "id": "ITEM_17",
+    "address": "성남동",
+    "real_pin": null,
+    "status": "multiple",
+    "message": "검색결과가 10개입니다. 직접 검색 필요"
+  },
+  {
+    "id": "2263",
+    "address": "현대그린타운 제2층 제206호",
+    "real_pin": "13111996145292",
+    "status": "success",
+    "message": null
+  }
+]
